@@ -9,7 +9,7 @@ import os
 import cv2
 import time
 import torch
-from model2 import myIFCNN
+from model2 import myImageFusion
 
 os.environ['CUDA_DEVICE_ORDER']='PCI_BUS_ID'
 os.environ['CUDA_VISIBLE_DEVICES']='0'
@@ -38,7 +38,7 @@ else:
     model_name = 'IFCNN-MAX'
 
 # load pretrained model
-model = myIFCNN(fuse_scheme=fuse_scheme)
+model = myImageFusion(fuse_scheme=fuse_scheme)
 model.load_state_dict(torch.load('snapshots2/'+ model_name + '.pth'))
 model.eval()
 model = model.cuda()

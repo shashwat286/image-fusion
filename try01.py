@@ -1,5 +1,5 @@
 import torch
-from model1 import myIFCNN
+from model1 import myImageFusion
 
 model=myIFCNN(fuse_scheme=0)
 torch.save(model.state_dict(), "snapshots/IFCNN-MAX.pth")

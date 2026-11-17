@@ -9,7 +9,7 @@ import os
 import cv2
 import time
 import torch
-from model1 import myIFCNN
+from model1 import myImageFusion
 
 os.environ['CUDA_DEVICE_ORDER']='PCI_BUS_ID'
 os.environ['CUDA_VISIBLE_DEVICES']='0'
